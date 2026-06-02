@@ -1,0 +1,93 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+logs/
+Logs/
+var/log/
+debug.log
+cleanup.log
+watcher.log
+launchdaemon.stderr.log
+launchdaemon.stdout.log
+
+# Runtime state / lock files
+user-state
+last-cleanup.timestamp
+*.lock
+*.pid
+
+# Backups
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.bak.*
+backup/
+backups/
+
+# Local test output
+test-output/
+tmp/
+temp/
+.cache/
+
+# Build / release archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pkg
+*.msi
+*.exe
+
+# Keep release scripts, but ignore generated release folders if needed
+dist/
+build/
+out/
+
+# Secrets / local config
+.env
+.env.local
+*.secret
+*.key
+*.pem
+*.p12
+*.mobileconfig
+
+# Shell script local copies
+*.local.sh
+
+# Word temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# LibreOffice temporary files
+.~lock.*
+
+# Node / tooling, if docs site is added later
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS-specific installed paths should never be committed
+opt/shared-mac/
+var/log/shared-mac/
